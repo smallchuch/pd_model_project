@@ -9,7 +9,10 @@ scikit-learn==1.8.0
 joblib
 matplotlib
 seaborn
-optbinning
-lightgbm
+# optbinning is pinned because binning_process.pkl was saved with 1.0.x: 1.1.0 can't read it.
+# ortools is pinned to the release optbinning 1.0.0 was built against (it imports pywraplp at load).
+optbinning==1.0.0
+ortools==9.15.6755
+lightgbm==4.6.0
 pyarrow
 pytest
