@@ -181,17 +181,25 @@ Lighter = lower repayment difficulty, darker = higher. **Bars that move away fro
 ## External Credit Scores {data-kick="Signal"}
 
 ```{python}
-#| fig-width: 10
-#| fig-height: 4.6
+#| fig-width: 12.6
+#| fig-height: 4
 #| out-width: "100%"
 fig, axes = default_rate_by_bin(
     df, ["EXT_SOURCE_2", "EXT_SOURCE_3", "EXT_SOURCE_1"],
     target="TARGET", ncols=3, bins=10, bin_label="rank",
-    grade_scale=BRAND_RAMP, na_as_bin=True, panel_w=3.7, panel_h=3.3,
-    show_base_rate=False,
+    grade_scale=BRAND_RAMP, na_as_bin=True, panel_w=4.2, panel_h=4.0,
+    show_base_rate=False, rotation=0, title_pad=8,
 )
 strip_bar_labels(axes)
 for ax in np.ravel(np.asarray(axes)):
+    # Drop the "quantile bins · n=… · % missing" subtitle (title_pad above closes its gap).
+    for t in list(ax.texts):
+        if "bins ·" in t.get_text():
+            t.remove()
+    # Flat tick labels; "Missing" drops to a second line so it clears "10".
+    ticks = [l.get_text() for l in ax.get_xticklabels()]
+    ax.set_xticks(ax.get_xticks(), ["\nMissing" if t == "Missing" else t for t in ticks],
+                  rotation=0, ha="center", fontsize=s("small"))
     ax.yaxis.set_major_formatter(mticker.PercentFormatter(xmax=1))
 add_baseline(axes, BASE)
 plt.show()
