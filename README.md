@@ -33,6 +33,7 @@ pd_model_project/
 ├── 03_Challenger_Model_LightGBM/           LightGBM challenger, same features and split (notebook + deck)
 ├── 04_Final_Results_and_Reccomendations/   Results deck, borrower personas, assessment path by grade
 ├── 05_Applicant_PD_Dashboard/              Streamlit app, model registry, config, tests
+├── Learning_Guide/                         Concepts, questions and challenges for learning the repo
 ├── lib/                                    Shared helpers used by the notebooks and decks
 ├── Model Defense Work/                     Self-check questions on the EDA
 ├── PD_Model_Project_Outline.md             Stage-by-stage reference for the pipeline
