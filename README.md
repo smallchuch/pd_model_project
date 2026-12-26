@@ -1,5 +1,3 @@
-<!-- Draft written by AI from project notes. Reword into my own voice before publishing (task 1.4 / 7.6). Remove TODO comments when each section is done. -->
-
 # Probability of Default (PD) Model for Consumer Lending
 
 An end-to-end credit risk project: from raw application data to a deployed tool that estimates an applicant's probability of payment difficulty, assigns a risk grade, and shows the assessment path for that grade.
