@@ -1,5 +1,5 @@
 ---
-# Revised 2026-11-02 from stage_04_lending_decisions_revision_brief. AI-written revision.
+# Revised 2026-11-02 from stage_04_lending_decisions_revision_brief.
 # Render from this folder: quarto render pd_recommendations.qmd --to revealjs
 # Grade results come from 05_Applicant_PD_Dashboard/config/risk_grades.json (test_set_check).
 # Example applicants come from ../personas.json and are scored live with pd_app (needs the dashboard venv).

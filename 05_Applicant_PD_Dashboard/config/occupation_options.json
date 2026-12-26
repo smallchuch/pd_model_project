@@ -1,5 +1,5 @@
 {
-  "description": "Occupation options for the form: the 18 dataset values, unchanged. Agreed 2026-10-15. Written by AI.",
+  "description": "Occupation options for the form: the 18 dataset values, unchanged. Agreed 2026-10-15.",
   "field": "OCCUPATION_TYPE",
   "required": true,
   "blank_allowed": false,

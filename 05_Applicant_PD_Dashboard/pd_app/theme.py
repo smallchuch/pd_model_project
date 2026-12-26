@@ -1,4 +1,4 @@
-"""Portfolio styling for the Streamlit app. Written by AI.
+"""Portfolio styling for the Streamlit app.
 
 Colours, fonts and card styles copied from smallchuch.github.io/styles.css,
 so the dashboard looks like part of the portfolio site. app.py calls

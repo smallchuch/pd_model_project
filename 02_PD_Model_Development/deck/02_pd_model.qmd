@@ -1,5 +1,5 @@
 ---
-# Revised 2026-11-02 from baseline_pd_scorecard_revision_brief. AI-written revision.
+# Revised 2026-11-02 from baseline_pd_scorecard_revision_brief.
 title: "Baseline PD Scorecard"
 subtitle: "Logistic Regression With Weight of Evidence"
 author: "Evan Reynolds"

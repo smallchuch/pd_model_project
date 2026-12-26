@@ -1,6 +1,6 @@
 """LightGBM challenger: one engineered row in, the standard result dict out.
 
-Written by AI. Same contract as scorecard.py: score(row, model_dir) returns
+Same contract as scorecard.py: score(row, model_dir) returns
 {model, version, pd, features_used, test_gini}. registry.py adds role and
 calibration. Unlike the scorecard there is no WOE step: the four categorical
 columns are converted to pandas Categorical using the levels saved from

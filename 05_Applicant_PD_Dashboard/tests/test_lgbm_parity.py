@@ -1,4 +1,4 @@
-"""Parity tests for the LightGBM challenger adapter. Written by AI.
+"""Parity tests for the LightGBM challenger adapter.
 
 Run from the 05_Applicant_PD_Dashboard folder:
     python -m pytest tests -v

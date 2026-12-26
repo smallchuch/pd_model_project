@@ -1,5 +1,5 @@
 {
-  "description": "Example applicants, one per risk grade. Written by AI, 2026-10-27. Field labels match the Streamlit form exactly, so the same file can drive a 'load persona' option in the app. Age is narrative and validation only: the model does not use it.",
+  "description": "Example applicants, one per risk grade. Created 2026-10-27. Field labels match the Streamlit form exactly, so the same file can drive a 'load persona' option in the app. Age is narrative and validation only: the model does not use it.",
   "loan_note": "All personas borrow 500,000 over 36 months so only the risk traits differ. 24 months and a 450,000 purchase price are avoided (known risk spikes, see model_notes.json).",
   "personas": [
     {

@@ -1,5 +1,5 @@
 {
-  "description": "Employment field rules per income type, agreed 2026-10-07; out-of-policy block added 2026-10-15 (written by AI). Based on train_raw.parquet.",
+  "description": "Employment field rules per income type, agreed 2026-10-07; out-of-policy block added 2026-10-15. Based on train_raw.parquet.",
   "years_to_days": "DAYS_EMPLOYED = -1 * years * 365.25",
   "income_types": {
     "Working": {

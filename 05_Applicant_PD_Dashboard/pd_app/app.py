@@ -1,4 +1,4 @@
-"""Applicant PD dashboard (Streamlit). Written by AI.
+"""Applicant PD dashboard (Streamlit).
 
 Run from the 05_Applicant_PD_Dashboard folder:
     streamlit run pd_app/app.py

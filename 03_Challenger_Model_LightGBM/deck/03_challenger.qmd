@@ -1,5 +1,5 @@
 ---
-# Revised 2026-11-02 to mirror the Stage 02 revision. Draft, AI-written. Confirm against the design brief.
+# Revised 2026-11-02 to mirror the Stage 02 revision. Confirm against the design brief.
 title: "LightGBM Challenger"
 subtitle: "Does a flexible model find signal the scorecard misses?"
 author: "Evan Reynolds"

@@ -1,5 +1,5 @@
 {
-  "description": "Plain-language education options for the form. Agreed 2026-10-15, option A (data-consistent). Written by AI.",
+  "description": "Plain-language education options for the form. Agreed 2026-10-15, option A (data-consistent).",
   "field": "NAME_EDUCATION_TYPE",
   "required": true,
   "options": [

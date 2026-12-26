@@ -1,6 +1,5 @@
 """Scorecard model: one raw row in, the standard result dict out.
 
-Skeleton and docstrings written by AI. Function bodies marked TODO are for Chuch to write.
 Everything this model needs lives in its own registry folder, so a challenger
 can sit next to it with different bins and coefficients.
 """

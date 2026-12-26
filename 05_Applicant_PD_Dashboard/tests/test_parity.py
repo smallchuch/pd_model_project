@@ -1,4 +1,4 @@
-"""Parity and lookup tests for the applicant PD app. Written by AI.
+"""Parity and lookup tests for the applicant PD app.
 
 Run from the 05_Applicant_PD_Dashboard folder:
     python -m pytest tests -v

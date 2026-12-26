@@ -1,6 +1,5 @@
 """Model registry: find every model folder and score a row with each one.
 
-Written by AI.
 
 How it works
   registry/

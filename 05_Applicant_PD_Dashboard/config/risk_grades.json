@@ -1,5 +1,5 @@
 {
-  "description": "Risk grade master scale, agreed 2026-10-16 (option B: fixed PD bands, Grade 1 = lowest risk). Written by AI. The same scale applies to every model, so champion and challenger grades are comparable.",
+  "description": "Risk grade master scale, agreed 2026-10-16 (option B: fixed PD bands, Grade 1 = lowest risk). The same scale applies to every model, so champion and challenger grades are comparable.",
   "lower_bound_inclusive": true,
   "grades": [
     {"grade": 1, "label": "Very low risk", "pd_min": 0.00, "pd_max": 0.03, "style": "safe"},

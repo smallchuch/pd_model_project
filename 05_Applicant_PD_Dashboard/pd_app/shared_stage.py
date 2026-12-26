@@ -1,6 +1,5 @@
 """Shared stage: form answers in, one row of engineered raw inputs out.
 
-Skeleton drafted by AI. Function bodies marked TODO are for Chuch to write.
 The config files in ../config hold every rule, so nothing here is hardcoded.
 """
 import json
@@ -120,7 +119,7 @@ def engineer(form):
 
 
 def validate(form):
-    """Check form answers before engineer(). Written by AI.
+    """Check form answers before engineer().
     Returns (errors, warnings), two lists of strings.
     errors block scoring; warnings are shown but scoring still runs.
     Rules: employment_rules.json 'age_checks', loan_terms.json 'term_months'."""
@@ -154,7 +153,7 @@ def validate(form):
 
 
 def risk_grade(pd_value):
-    """PD -> grade dict from the master scale. Written by AI.
+    """PD -> grade dict from the master scale.
     Bands include their lower bound: PD of exactly 3% is Grade 2.
     Table: risk_grades.json."""
     for g in load_config('risk_grades')['grades']:

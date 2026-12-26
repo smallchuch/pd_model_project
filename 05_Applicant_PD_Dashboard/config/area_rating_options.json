@@ -1,5 +1,5 @@
 {
-  "description": "Area rating field. Agreed 2026-10-15: shown as the dataset's 1 to 3 rating, assigned by the lender. Written by AI.",
+  "description": "Area rating field. Agreed 2026-10-15: shown as the dataset's 1 to 3 rating, assigned by the lender.",
   "field": "REGION_RATING_CLIENT_W_CITY",
   "required": true,
   "form_label": "Area rating (assigned by lender)",

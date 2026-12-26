@@ -1,5 +1,5 @@
 ---
-# Revised 2026-11-02 from eda_slideshow_revision_brief. AI-written revision.
+# Revised 2026-11-02 from eda_slideshow_revision_brief.
 title: "What Predicts Repayment Difficulty?"
 subtitle: "Home Credit application data · [Kaggle competition](https://www.kaggle.com/competitions/home-credit-default-risk)"
 author: "Evan Reynolds"
